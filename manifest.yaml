@@ -1,0 +1,8 @@
+# Component manifest — machine-readable identity (role lives HERE, not in the name).
+name: sciqnt-performance
+import: sq_performance
+repo: sciqnt/sq-performance
+role: analytics-lib
+depends_on: [sciqnt-schema]
+published_from: sciqnt/sciqnt   # virtual-monorepo source of truth (transition)
+license: MIT
